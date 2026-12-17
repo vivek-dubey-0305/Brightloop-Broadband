@@ -1,0 +1,133 @@
+{
+  "totalQuestions": 8,
+  "vectorOnlyRetrievalPassed": 3,
+  "hybridRetrievalPassed": 8,
+  "overallPassed": 8,
+  "generatedAt": "2026-12-17T17:08:42.421Z",
+  "results": [
+    {
+      "id": 1,
+      "question": "What is the refund window for a connection activated today?",
+      "expectedDocuments": [
+        "refund-policy-2026.md"
+      ],
+      "vectorRetrievedTopDoc": null,
+      "hybridRetrievedTopDoc": "refund-policy-2026.md",
+      "vectorRetrievalPass": false,
+      "hybridRetrievalPass": true,
+      "expectedDecision": "ANSWER",
+      "actualDecision": "ANSWER",
+      "decisionPass": true,
+      "keywordsPass": true,
+      "pass": true
+    },
+    {
+      "id": 2,
+      "question": "How much is the Plus plan?",
+      "expectedDocuments": [
+        "plans.md"
+      ],
+      "vectorRetrievedTopDoc": null,
+      "hybridRetrievedTopDoc": "plans.md",
+      "vectorRetrievalPass": false,
+      "hybridRetrievalPass": true,
+      "expectedDecision": "ANSWER",
+      "actualDecision": "ANSWER",
+      "decisionPass": true,
+      "keywordsPass": true,
+      "pass": true
+    },
+    {
+      "id": 3,
+      "question": "Which plan includes a static IP?",
+      "expectedDocuments": [
+        "plans.md"
+      ],
+      "vectorRetrievedTopDoc": null,
+      "hybridRetrievedTopDoc": "plans.md",
+      "vectorRetrievalPass": false,
+      "hybridRetrievalPass": true,
+      "expectedDecision": "ANSWER",
+      "actualDecision": "ANSWER",
+      "decisionPass": true,
+      "keywordsPass": true,
+      "pass": true
+    },
+    {
+      "id": 4,
+      "question": "What does E-417 mean?",
+      "expectedDocuments": [
+        "router-error-codes.md"
+      ],
+      "vectorRetrievedTopDoc": null,
+      "hybridRetrievedTopDoc": "router-error-codes.md",
+      "vectorRetrievalPass": false,
+      "hybridRetrievalPass": true,
+      "expectedDecision": "ANSWER",
+      "actualDecision": "ANSWER",
+      "decisionPass": true,
+      "keywordsPass": true,
+      "pass": true
+    },
+    {
+      "id": 5,
+      "question": "My router has a solid red light. What should I do?",
+      "expectedDocuments": [
+        "router-error-codes.md"
+      ],
+      "vectorRetrievedTopDoc": "router-error-codes.md",
+      "hybridRetrievedTopDoc": "router-error-codes.md",
+      "vectorRetrievalPass": true,
+      "hybridRetrievalPass": true,
+      "expectedDecision": "ANSWER",
+      "actualDecision": "ANSWER",
+      "decisionPass": true,
+      "keywordsPass": true,
+      "pass": true
+    },
+    {
+      "id": 6,
+      "question": "Mera home connection docket raise karne ke baad 3 din se band hai. Kitna credit milega?",
+      "expectedDocuments": [
+        "service-levels.md"
+      ],
+      "vectorRetrievedTopDoc": null,
+      "hybridRetrievedTopDoc": "service-levels.md",
+      "vectorRetrievalPass": false,
+      "hybridRetrievalPass": true,
+      "expectedDecision": "ANSWER",
+      "actualDecision": "ANSWER",
+      "decisionPass": true,
+      "keywordsPass": true,
+      "pass": true
+    },
+    {
+      "id": 7,
+      "question": "Do you sell TV packages?",
+      "expectedDocuments": [],
+      "vectorRetrievedTopDoc": null,
+      "hybridRetrievedTopDoc": null,
+      "vectorRetrievalPass": true,
+      "hybridRetrievalPass": true,
+      "expectedDecision": "DECLINE",
+      "actualDecision": "DECLINE",
+      "decisionPass": true,
+      "keywordsPass": true,
+      "pass": true
+    },
+    {
+      "id": 8,
+      "question": "What time does the Pune office open?",
+      "expectedDocuments": [],
+      "vectorRetrievedTopDoc": null,
+      "hybridRetrievedTopDoc": null,
+      "vectorRetrievalPass": true,
+      "hybridRetrievalPass": true,
+      "expectedDecision": "DECLINE",
+      "actualDecision": "DECLINE",
+      "decisionPass": true,
+      "keywordsPass": true,
+      "pass": true
+    }
+  ]
+}

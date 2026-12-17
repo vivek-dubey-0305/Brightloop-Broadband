@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "question": "What is the refund window for a connection activated today?",
+    "expectedDocuments": ["refund-policy-2026.md"],
+    "expectedKeywords": ["30 days"],
+    "shouldAnswer": true
+  },
+  {
+    "id": 2,
+    "question": "How much is the Plus plan?",
+    "expectedDocuments": ["plans.md"],
+    "expectedKeywords": ["799"],
+    "shouldAnswer": true
+  },
+  {
+    "id": 3,
+    "question": "Which plan includes a static IP?",
+    "expectedDocuments": ["plans.md"],
+    "expectedKeywords": ["Max"],
+    "shouldAnswer": true
+  },
+  {
+    "id": 4,
+    "question": "What does E-417 mean?",
+    "expectedDocuments": ["router-error-codes.md"],
+    "expectedKeywords": ["No signal", "fibre"],
+    "shouldAnswer": true
+  },
+  {
+    "id": 5,
+    "question": "My router has a solid red light. What should I do?",
+    "expectedDocuments": ["router-error-codes.md"],
+    "expectedKeywords": ["fibre cable", "fault docket"],
+    "shouldAnswer": true
+  },
+  {
+    "id": 6,
+    "question": "Mera home connection docket raise karne ke baad 3 din se band hai. Kitna credit milega?",
+    "expectedDocuments": ["service-levels.md"],
+    "expectedKeywords": ["two days", "rental"],
+    "shouldAnswer": true
+  },
+  {
+    "id": 7,
+    "question": "Do you sell TV packages?",
+    "expectedDocuments": [],
+    "expectedKeywords": [],
+    "shouldAnswer": false
+  },
+  {
+    "id": 8,
+    "question": "What time does the Pune office open?",
+    "expectedDocuments": [],
+    "expectedKeywords": [],
+    "shouldAnswer": false
+  }
+]
