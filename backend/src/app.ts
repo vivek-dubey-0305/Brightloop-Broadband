@@ -4,6 +4,7 @@ import multer from "multer";
 import { env } from "./config/env";
 import documentsRoutes from "./routes/documents.routes";
 import healthRoutes from "./routes/health.routes";
+import questionsRoutes from "./routes/questions.routes";
 import { HttpError } from "./services/document.service";
 
 export function createApp() {
@@ -14,6 +15,7 @@ export function createApp() {
 
   app.use("/", healthRoutes);
   app.use("/api/documents", documentsRoutes);
+  app.use("/api/questions", questionsRoutes);
 
   // Centralized error handler so Multer & validation errors return clean JSON
   app.use((err: unknown, _req: Request, res: Response, _next: NextFunction) => {
@@ -30,6 +32,11 @@ export function createApp() {
 
     if (err instanceof HttpError) {
       res.status(err.statusCode).json({ error: err.message });
+      return;
+    }
+
+    if (err instanceof SyntaxError && "status" in err && (err as { status?: number }).status === 400) {
+      res.status(400).json({ error: "Invalid JSON payload." });
       return;
     }
 

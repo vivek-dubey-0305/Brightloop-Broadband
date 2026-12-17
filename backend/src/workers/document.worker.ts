@@ -1,6 +1,7 @@
 import { env } from "../config/env";
 import { pool } from "../db/pool";
-import { EmbeddingProvider, ZeroEmbeddingProvider } from "../providers/llm.provider";
+import { GeminiProvider } from "../providers/gemini.provider";
+import { EmbeddingProvider } from "../providers/llm.provider";
 import { chunkText } from "../services/chunking.service";
 
 const POLL_INTERVAL_MS = 1500;
@@ -211,9 +212,7 @@ export async function processNextJob(
  * Starts the background worker polling loop until SIGINT/SIGTERM.
  */
 export async function startWorkerLoop(
-  embeddingProvider: EmbeddingProvider = new ZeroEmbeddingProvider(
-    env.EMBEDDING_DIMENSIONS
-  )
+  embeddingProvider: EmbeddingProvider = new GeminiProvider()
 ): Promise<void> {
   let stopping = false;
 
